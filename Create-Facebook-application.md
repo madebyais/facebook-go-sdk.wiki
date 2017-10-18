@@ -1,4 +1,4 @@
-This page will guide you about how to generate an access token.
+This page will guide you about how to create a Facebook application.
 
 1. First, please create a facebook app. You can go to `https://developers.facebook.com/`
 
